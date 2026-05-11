@@ -1,0 +1,92 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="masteranasayfa.master.cs" Inherits="_241613042_sevgiünal_blogsitesi.masteranasayfa" %>
+
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title><asp:ContentPlaceHolder ID="TitleContent" runat="server">Kişisel Blog</asp:ContentPlaceHolder></title>
+    
+    <asp:ContentPlaceHolder ID="head" runat="server"></asp:ContentPlaceHolder>
+    
+    <link href="<%= ResolveUrl("~/css/base.css") %>" rel="stylesheet" />
+    <link href="<%= ResolveUrl("~/css/style.css") %>" rel="stylesheet" />
+    <link href="<%= ResolveUrl("~/css/font-awesome.css") %>" rel="stylesheet" />
+    <link href="<%= ResolveUrl("~/css/bootstrap.min.css") %>" rel="stylesheet" />
+    <link href="<%= ResolveUrl("~/css/prettyPhoto.css") %>" rel="stylesheet" /> 
+    <link href="<%= ResolveUrl("~/css/animate.css") %>" rel="stylesheet" />
+    <link href="<%= ResolveUrl("~/css/hoverex.css") %>" rel="stylesheet" />
+    <link href="<%= ResolveUrl("~/css/patua-one.css") %>" rel="stylesheet" />
+    <link href="<%= ResolveUrl("~/css/noto-sans.css") %>" rel="stylesheet" />
+
+    <script src="<%= ResolveUrl("~/js/jquery-1.8.3.min.js") %>"></script>
+    <script src="<%= ResolveUrl("~/js/bootstrap.min.js") %>"></script>
+    <script src="<%= ResolveUrl("~/js/jquery.hoverex.min.js") %>"></script>
+    <script src="<%= ResolveUrl("~/js/jquery.prettyPhoto.js") %>"></script>
+    <script src="<%= ResolveUrl("~/js/tab-animation.js") %>"></script> 
+    <script src="<%= ResolveUrl("~/js/validation.js") %>"></script>
+    <script src="<%= ResolveUrl("~/js/jquery.easing.1.3.js") %>"></script>
+
+    <style>
+        /* Sizin Loader Stiliniz */
+        #ef-loader-overlay {
+            position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+            background: #fff; z-index: 9999; display: flex;
+            align-items: center; justify-content: center;
+        }
+        #ef-loader-overlay img { width: 80px; height: 80px; }
+
+
+        .footer {
+    clear: both;
+    position: relative;
+    z-index: 10;
+}
+#content {
+    position: relative;
+    overflow: hidden;
+}
+
+
+
+    </style>
+</head>
+
+<body>
+    <form runat="server">
+        <div id="ef-loader-overlay">
+            <img src="<%= ResolveUrl("~/images/loader.gif") %>" alt="Yükleniyor..." />
+        </div>
+
+        <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server" />
+    
+        <script>
+            $(window).on("load", function () {
+                $("#ef-loader-overlay").fadeOut(700);
+            });
+            // Sayfa yüklendikten sonra tab animasyonlarını başlat
+            $(document).ready(function () {
+                $('#nav a').click(function (e) {
+                    e.preventDefault();
+                    var target = $(this).attr('href');
+                    var targetIndex = $(target).data('index');
+                    showTab(targetIndex);
+                });
+
+                // Başlangıç sekmesini gösterme
+                showTab(1); // Varsayılan olarak Hakkımda sekmesini açar.
+            });
+
+
+
+        </script>
+
+                <footer class="footer">
+            <p>Sevgi Ünal © 2025 Tüm Hakları Saklıdır.</p>
+            <p id="back-top" style="display: none;">
+                <a href="#top"><i class="icon-angle-up"></i></a>
+            </p>
+        </footer>
+    </form>
+</body>
+</html>

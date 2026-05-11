@@ -1,0 +1,13 @@
+C:\Users\igves\OneDrive\Desktop\241613042_sevgiünal_blogsitesi\241613042_sevgiünal_blogsitesi\Provider.Business\bin\Debug\Provider.Business.dll
+C:\Users\igves\OneDrive\Desktop\241613042_sevgiünal_blogsitesi\241613042_sevgiünal_blogsitesi\Provider.Business\bin\Debug\Provider.Business.pdb
+C:\Users\igves\OneDrive\Desktop\241613042_sevgiünal_blogsitesi\241613042_sevgiünal_blogsitesi\Provider.Business\bin\Debug\Entity.DTO.dll
+C:\Users\igves\OneDrive\Desktop\241613042_sevgiünal_blogsitesi\241613042_sevgiünal_blogsitesi\Provider.Business\bin\Debug\Provider.Data.dll
+C:\Users\igves\OneDrive\Desktop\241613042_sevgiünal_blogsitesi\241613042_sevgiünal_blogsitesi\Provider.Business\bin\Debug\Entity.DTO.pdb
+C:\Users\igves\OneDrive\Desktop\241613042_sevgiünal_blogsitesi\241613042_sevgiünal_blogsitesi\Provider.Business\bin\Debug\Entity.DTO.dll.config
+C:\Users\igves\OneDrive\Desktop\241613042_sevgiünal_blogsitesi\241613042_sevgiünal_blogsitesi\Provider.Business\bin\Debug\Provider.Data.pdb
+C:\Users\igves\OneDrive\Desktop\241613042_sevgiünal_blogsitesi\241613042_sevgiünal_blogsitesi\Provider.Business\bin\Debug\Provider.Data.dll.config
+C:\Users\igves\OneDrive\Desktop\241613042_sevgiünal_blogsitesi\241613042_sevgiünal_blogsitesi\Provider.Business\obj\Debug\Provider.Business.csproj.AssemblyReference.cache
+C:\Users\igves\OneDrive\Desktop\241613042_sevgiünal_blogsitesi\241613042_sevgiünal_blogsitesi\Provider.Business\obj\Debug\Provider.Business.csproj.CoreCompileInputs.cache
+C:\Users\igves\OneDrive\Desktop\241613042_sevgiünal_blogsitesi\241613042_sevgiünal_blogsitesi\Provider.Business\obj\Debug\Provider.0BEED6FC.Up2Date
+C:\Users\igves\OneDrive\Desktop\241613042_sevgiünal_blogsitesi\241613042_sevgiünal_blogsitesi\Provider.Business\obj\Debug\Provider.Business.dll
+C:\Users\igves\OneDrive\Desktop\241613042_sevgiünal_blogsitesi\241613042_sevgiünal_blogsitesi\Provider.Business\obj\Debug\Provider.Business.pdb

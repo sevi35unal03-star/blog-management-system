@@ -1,0 +1,54 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ordesignerObjectsDiagram dslVersion="1.0.0.0" absoluteBounds="0, 0, 11, 9.125" name="blog">
+  <DataContextMoniker Name="/blogDataContext" />
+  <nestedChildShapes>
+    <classShape Id="1b0e14d5-7678-448f-af98-b3f98bbb1517" absoluteBounds="0.75, 0.75, 2, 1.9631982421875">
+      <DataClassMoniker Name="/blogDataContext/BiEgitim" />
+      <nestedChildShapes>
+        <elementListCompartment Id="55f432da-01c0-48a9-ae12-27ba0655f4a8" absoluteBounds="0.765, 1.21, 1.9700000000000002, 1.4031982421875" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="d2c82179-059d-4464-b8ff-33e7c5c13868" absoluteBounds="3.75, 0.75, 2, 1.5785953776041666">
+      <DataClassMoniker Name="/blogDataContext/Yapilanİs" />
+      <nestedChildShapes>
+        <elementListCompartment Id="c441320d-7a6e-4534-85cd-178a0486e5bb" absoluteBounds="3.765, 1.21, 1.9700000000000002, 1.0185953776041665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="474cbb23-2f9d-476d-9182-3b691731cf77" absoluteBounds="0.75, 3.75, 2, 1.7708968098958326">
+      <DataClassMoniker Name="/blogDataContext/BiİsDeneyim" />
+      <nestedChildShapes>
+        <elementListCompartment Id="82ddbd19-13cd-44d8-a098-ac5bf5b3ab3e" absoluteBounds="0.765, 4.21, 1.9700000000000002, 1.2108968098958333" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="827cacba-ed0f-4c20-a333-d0a49d37b34a" absoluteBounds="3.75, 3.75, 2, 1.3862939453125005">
+      <DataClassMoniker Name="/blogDataContext/BiYetenek" />
+      <nestedChildShapes>
+        <elementListCompartment Id="87ec58da-97a1-49ca-8e04-94c55552a227" absoluteBounds="3.765, 4.21, 1.9700000000000002, 0.8262939453125" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="b072e371-3ce9-4ecd-8070-1a71274ac4ca" absoluteBounds="6.75, 0.75, 2, 1.5785953776041666">
+      <DataClassMoniker Name="/blogDataContext/Calisma" />
+      <nestedChildShapes>
+        <elementListCompartment Id="41064ef6-999b-4e81-a613-145630a32d72" absoluteBounds="6.765, 1.21, 1.9700000000000002, 1.0185953776041665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="c03ca8ef-9ab6-46d3-9e94-fd901bfb802c" absoluteBounds="0.75, 6.75, 2, 2.1554996744791666">
+      <DataClassMoniker Name="/blogDataContext/GelenMesajlar" />
+      <nestedChildShapes>
+        <elementListCompartment Id="712ad6f1-5d39-4fe0-9acd-b23b98531572" absoluteBounds="0.765, 7.21, 1.9700000000000002, 1.5954996744791665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="bf1aaf52-ad66-446c-aaf0-8a847292c24f" absoluteBounds="6.75, 3.75, 2, 1.9631982421875005">
+      <DataClassMoniker Name="/blogDataContext/GenelBilgi" />
+      <nestedChildShapes>
+        <elementListCompartment Id="8a3fbb02-bc60-4732-9a1a-9c96c33c4139" absoluteBounds="6.765, 4.21, 1.9700000000000002, 1.4031982421875" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="bc3caab8-b0d0-44e8-ab81-133b4d430584" absoluteBounds="3.75, 6.75, 2, 1.3862939453125005">
+      <DataClassMoniker Name="/blogDataContext/Hakkimda" />
+      <nestedChildShapes>
+        <elementListCompartment Id="83bd5aeb-1fee-4304-a6a4-bed32057833b" absoluteBounds="3.765, 7.21, 1.9700000000000002, 0.8262939453125" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+  </nestedChildShapes>
+</ordesignerObjectsDiagram>

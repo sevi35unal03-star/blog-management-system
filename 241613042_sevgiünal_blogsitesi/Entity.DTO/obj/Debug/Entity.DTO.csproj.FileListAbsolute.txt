@@ -1,0 +1,7 @@
+C:\Users\igves\OneDrive\Desktop\241613042_sevgiünal_blogsitesi\241613042_sevgiünal_blogsitesi\Entity.DTO\bin\Debug\Entity.DTO.dll.config
+C:\Users\igves\OneDrive\Desktop\241613042_sevgiünal_blogsitesi\241613042_sevgiünal_blogsitesi\Entity.DTO\bin\Debug\Entity.DTO.dll
+C:\Users\igves\OneDrive\Desktop\241613042_sevgiünal_blogsitesi\241613042_sevgiünal_blogsitesi\Entity.DTO\bin\Debug\Entity.DTO.pdb
+C:\Users\igves\OneDrive\Desktop\241613042_sevgiünal_blogsitesi\241613042_sevgiünal_blogsitesi\Entity.DTO\obj\Debug\Entity.DTO.csproj.AssemblyReference.cache
+C:\Users\igves\OneDrive\Desktop\241613042_sevgiünal_blogsitesi\241613042_sevgiünal_blogsitesi\Entity.DTO\obj\Debug\Entity.DTO.csproj.CoreCompileInputs.cache
+C:\Users\igves\OneDrive\Desktop\241613042_sevgiünal_blogsitesi\241613042_sevgiünal_blogsitesi\Entity.DTO\obj\Debug\Entity.DTO.dll
+C:\Users\igves\OneDrive\Desktop\241613042_sevgiünal_blogsitesi\241613042_sevgiünal_blogsitesi\Entity.DTO\obj\Debug\Entity.DTO.pdb

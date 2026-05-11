@@ -1,0 +1,700 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2451004E-8422-408C-B1E5-04AE8C31472F}|Provider.Data\\Provider.Data.csproj|C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\provider.data\\concrate\\yapilan\u0130srepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2451004E-8422-408C-B1E5-04AE8C31472F}|Provider.Data\\Provider.Data.csproj|solutionrelative:provider.data\\concrate\\yapilan\u0130srepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2451004E-8422-408C-B1E5-04AE8C31472F}|Provider.Data\\Provider.Data.csproj|C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\provider.data\\concrate\\isdeneyimrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2451004E-8422-408C-B1E5-04AE8C31472F}|Provider.Data\\Provider.Data.csproj|solutionrelative:provider.data\\concrate\\isdeneyimrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2451004E-8422-408C-B1E5-04AE8C31472F}|Provider.Data\\Provider.Data.csproj|C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\provider.data\\abstract\\ihakkimdarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2451004E-8422-408C-B1E5-04AE8C31472F}|Provider.Data\\Provider.Data.csproj|solutionrelative:provider.data\\abstract\\ihakkimdarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F885BB61-60DE-4AC2-AD23-1D6027C70CCB}|241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi.csproj|c:\\users\\igves\\onedrive\\desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\admin\\calismay\u00F6netimi.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F885BB61-60DE-4AC2-AD23-1D6027C70CCB}|241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi.csproj|solutionrelative:241613042_sevgi\u00FCnal_blogsitesi\\admin\\calismay\u00F6netimi.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F885BB61-60DE-4AC2-AD23-1D6027C70CCB}|241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi.csproj|C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\admin\\calismay\u00F6netimi.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{F885BB61-60DE-4AC2-AD23-1D6027C70CCB}|241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi.csproj|solutionrelative:241613042_sevgi\u00FCnal_blogsitesi\\admin\\calismay\u00F6netimi.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F885BB61-60DE-4AC2-AD23-1D6027C70CCB}|241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi.csproj|C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\index.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F885BB61-60DE-4AC2-AD23-1D6027C70CCB}|241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi.csproj|solutionrelative:241613042_sevgi\u00FCnal_blogsitesi\\index.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F885BB61-60DE-4AC2-AD23-1D6027C70CCB}|241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi.csproj|C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F885BB61-60DE-4AC2-AD23-1D6027C70CCB}|241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi.csproj|solutionrelative:241613042_sevgi\u00FCnal_blogsitesi\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F885BB61-60DE-4AC2-AD23-1D6027C70CCB}|241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi.csproj|C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\index.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{F885BB61-60DE-4AC2-AD23-1D6027C70CCB}|241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi.csproj|solutionrelative:241613042_sevgi\u00FCnal_blogsitesi\\index.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{976F34F6-9EA2-4B11-8FB5-D19EBFAED0D0}|Provider.Business\\Provider.Business.csproj|C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\provider.business\\concrete\\calismalarimmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{976F34F6-9EA2-4B11-8FB5-D19EBFAED0D0}|Provider.Business\\Provider.Business.csproj|solutionrelative:provider.business\\concrete\\calismalarimmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{976F34F6-9EA2-4B11-8FB5-D19EBFAED0D0}|Provider.Business\\Provider.Business.csproj|C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\provider.business\\abstract\\icalismalarimservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{976F34F6-9EA2-4B11-8FB5-D19EBFAED0D0}|Provider.Business\\Provider.Business.csproj|solutionrelative:provider.business\\abstract\\icalismalarimservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2451004E-8422-408C-B1E5-04AE8C31472F}|Provider.Data\\Provider.Data.csproj|C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\provider.data\\concrate\\yetenekrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2451004E-8422-408C-B1E5-04AE8C31472F}|Provider.Data\\Provider.Data.csproj|solutionrelative:provider.data\\concrate\\yetenekrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2451004E-8422-408C-B1E5-04AE8C31472F}|Provider.Data\\Provider.Data.csproj|C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\provider.data\\blogdataset.xsd||{07AC752B-D2B0-4DCD-AD9C-237BF561A30A}",
+      "RelativeMoniker": "D:0:0:{2451004E-8422-408C-B1E5-04AE8C31472F}|Provider.Data\\Provider.Data.csproj|solutionrelative:provider.data\\blogdataset.xsd||{07AC752B-D2B0-4DCD-AD9C-237BF561A30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2451004E-8422-408C-B1E5-04AE8C31472F}|Provider.Data\\Provider.Data.csproj|C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\provider.data\\concrate\\calismalarimrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2451004E-8422-408C-B1E5-04AE8C31472F}|Provider.Data\\Provider.Data.csproj|solutionrelative:provider.data\\concrate\\calismalarimrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2451004E-8422-408C-B1E5-04AE8C31472F}|Provider.Data\\Provider.Data.csproj|C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\provider.data\\abstract\\icalismalarimrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2451004E-8422-408C-B1E5-04AE8C31472F}|Provider.Data\\Provider.Data.csproj|solutionrelative:provider.data\\abstract\\icalismalarimrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D001CC5-4509-4671-AC8F-D28020A3C17C}|Entity.DTO\\Entity.DTO.csproj|C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\entity.dto\\abstract\\idto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D001CC5-4509-4671-AC8F-D28020A3C17C}|Entity.DTO\\Entity.DTO.csproj|solutionrelative:entity.dto\\abstract\\idto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D001CC5-4509-4671-AC8F-D28020A3C17C}|Entity.DTO\\Entity.DTO.csproj|C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\entity.dto\\concrete\\calismadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D001CC5-4509-4671-AC8F-D28020A3C17C}|Entity.DTO\\Entity.DTO.csproj|solutionrelative:entity.dto\\concrete\\calismadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2451004E-8422-408C-B1E5-04AE8C31472F}|Provider.Data\\Provider.Data.csproj|C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\provider.data\\concrate\\genelbilgirepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2451004E-8422-408C-B1E5-04AE8C31472F}|Provider.Data\\Provider.Data.csproj|solutionrelative:provider.data\\concrate\\genelbilgirepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2451004E-8422-408C-B1E5-04AE8C31472F}|Provider.Data\\Provider.Data.csproj|C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\provider.data\\abstract\\iyapilan\u0130srepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2451004E-8422-408C-B1E5-04AE8C31472F}|Provider.Data\\Provider.Data.csproj|solutionrelative:provider.data\\abstract\\iyapilan\u0130srepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2451004E-8422-408C-B1E5-04AE8C31472F}|Provider.Data\\Provider.Data.csproj|C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\provider.data\\abstract\\irepositoryy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2451004E-8422-408C-B1E5-04AE8C31472F}|Provider.Data\\Provider.Data.csproj|solutionrelative:provider.data\\abstract\\irepositoryy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F885BB61-60DE-4AC2-AD23-1D6027C70CCB}|241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi.csproj|C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\admin\\deneyimy\u00F6netimi.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{F885BB61-60DE-4AC2-AD23-1D6027C70CCB}|241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi.csproj|solutionrelative:241613042_sevgi\u00FCnal_blogsitesi\\admin\\deneyimy\u00F6netimi.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2451004E-8422-408C-B1E5-04AE8C31472F}|Provider.Data\\Provider.Data.csproj|C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\provider.data\\model\\blog.dbml||{B465B5AD-8799-4507-B90A-EE29ACF36AF9}|",
+      "RelativeMoniker": "D:0:0:{2451004E-8422-408C-B1E5-04AE8C31472F}|Provider.Data\\Provider.Data.csproj|solutionrelative:provider.data\\model\\blog.dbml||{B465B5AD-8799-4507-B90A-EE29ACF36AF9}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{976F34F6-9EA2-4B11-8FB5-D19EBFAED0D0}|Provider.Business\\Provider.Business.csproj|C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\provider.business\\concrete\\yetenekmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{976F34F6-9EA2-4B11-8FB5-D19EBFAED0D0}|Provider.Business\\Provider.Business.csproj|solutionrelative:provider.business\\concrete\\yetenekmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F885BB61-60DE-4AC2-AD23-1D6027C70CCB}|241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi.csproj|C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\admin\\yeteneky\u00F6netimi.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{F885BB61-60DE-4AC2-AD23-1D6027C70CCB}|241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi.csproj|solutionrelative:241613042_sevgi\u00FCnal_blogsitesi\\admin\\yeteneky\u00F6netimi.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F885BB61-60DE-4AC2-AD23-1D6027C70CCB}|241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi.csproj|C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\admin\\egitimy\u00F6netimi2.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{F885BB61-60DE-4AC2-AD23-1D6027C70CCB}|241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi.csproj|solutionrelative:241613042_sevgi\u00FCnal_blogsitesi\\admin\\egitimy\u00F6netimi2.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2451004E-8422-408C-B1E5-04AE8C31472F}|Provider.Data\\Provider.Data.csproj|C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\provider.data\\concrate\\gelenmesajrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2451004E-8422-408C-B1E5-04AE8C31472F}|Provider.Data\\Provider.Data.csproj|solutionrelative:provider.data\\concrate\\gelenmesajrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2451004E-8422-408C-B1E5-04AE8C31472F}|Provider.Data\\Provider.Data.csproj|C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\provider.data\\abstract\\iegitimrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2451004E-8422-408C-B1E5-04AE8C31472F}|Provider.Data\\Provider.Data.csproj|solutionrelative:provider.data\\abstract\\iegitimrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2451004E-8422-408C-B1E5-04AE8C31472F}|Provider.Data\\Provider.Data.csproj|C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\provider.data\\concrate\\egitimrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2451004E-8422-408C-B1E5-04AE8C31472F}|Provider.Data\\Provider.Data.csproj|solutionrelative:provider.data\\concrate\\egitimrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F885BB61-60DE-4AC2-AD23-1D6027C70CCB}|241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi.csproj|C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\admin\\adminmaster.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}",
+      "RelativeMoniker": "D:0:0:{F885BB61-60DE-4AC2-AD23-1D6027C70CCB}|241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi.csproj|solutionrelative:241613042_sevgi\u00FCnal_blogsitesi\\admin\\adminmaster.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F885BB61-60DE-4AC2-AD23-1D6027C70CCB}|241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi.csproj|C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\admin\\gelenmesajy\u00F6netimi.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{F885BB61-60DE-4AC2-AD23-1D6027C70CCB}|241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi.csproj|solutionrelative:241613042_sevgi\u00FCnal_blogsitesi\\admin\\gelenmesajy\u00F6netimi.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F885BB61-60DE-4AC2-AD23-1D6027C70CCB}|241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi.csproj|C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\admin\\yapilan\u0130sy\u00F6netimi.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{F885BB61-60DE-4AC2-AD23-1D6027C70CCB}|241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi.csproj|solutionrelative:241613042_sevgi\u00FCnal_blogsitesi\\admin\\yapilan\u0130sy\u00F6netimi.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F885BB61-60DE-4AC2-AD23-1D6027C70CCB}|241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi.csproj|C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\admin\\egitimy\u00F6netimi2.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F885BB61-60DE-4AC2-AD23-1D6027C70CCB}|241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi.csproj|solutionrelative:241613042_sevgi\u00FCnal_blogsitesi\\admin\\egitimy\u00F6netimi2.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F885BB61-60DE-4AC2-AD23-1D6027C70CCB}|241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi.csproj|C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\masteranasayfa.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}",
+      "RelativeMoniker": "D:0:0:{F885BB61-60DE-4AC2-AD23-1D6027C70CCB}|241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi.csproj|solutionrelative:241613042_sevgi\u00FCnal_blogsitesi\\masteranasayfa.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2451004E-8422-408C-B1E5-04AE8C31472F}|Provider.Data\\Provider.Data.csproj|C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\provider.data\\concrate\\hakkimdarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2451004E-8422-408C-B1E5-04AE8C31472F}|Provider.Data\\Provider.Data.csproj|solutionrelative:provider.data\\concrate\\hakkimdarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2451004E-8422-408C-B1E5-04AE8C31472F}|Provider.Data\\Provider.Data.csproj|C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\provider.data\\abstract\\igenelbilgirepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2451004E-8422-408C-B1E5-04AE8C31472F}|Provider.Data\\Provider.Data.csproj|solutionrelative:provider.data\\abstract\\igenelbilgirepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{976F34F6-9EA2-4B11-8FB5-D19EBFAED0D0}|Provider.Business\\Provider.Business.csproj|C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\provider.business\\concrete\\yapilan\u0130smanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{976F34F6-9EA2-4B11-8FB5-D19EBFAED0D0}|Provider.Business\\Provider.Business.csproj|solutionrelative:provider.business\\concrete\\yapilan\u0130smanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D001CC5-4509-4671-AC8F-D28020A3C17C}|Entity.DTO\\Entity.DTO.csproj|C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\entity.dto\\concrete\\gelenmesajdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D001CC5-4509-4671-AC8F-D28020A3C17C}|Entity.DTO\\Entity.DTO.csproj|solutionrelative:entity.dto\\concrete\\gelenmesajdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{976F34F6-9EA2-4B11-8FB5-D19EBFAED0D0}|Provider.Business\\Provider.Business.csproj|C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\provider.business\\concrete\\egitimmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{976F34F6-9EA2-4B11-8FB5-D19EBFAED0D0}|Provider.Business\\Provider.Business.csproj|solutionrelative:provider.business\\concrete\\egitimmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{976F34F6-9EA2-4B11-8FB5-D19EBFAED0D0}|Provider.Business\\Provider.Business.csproj|C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\provider.business\\abstract\\ihakkimdaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{976F34F6-9EA2-4B11-8FB5-D19EBFAED0D0}|Provider.Business\\Provider.Business.csproj|solutionrelative:provider.business\\abstract\\ihakkimdaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{976F34F6-9EA2-4B11-8FB5-D19EBFAED0D0}|Provider.Business\\Provider.Business.csproj|C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\provider.business\\concrete\\gelenbilgimanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{976F34F6-9EA2-4B11-8FB5-D19EBFAED0D0}|Provider.Business\\Provider.Business.csproj|solutionrelative:provider.business\\concrete\\gelenbilgimanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F885BB61-60DE-4AC2-AD23-1D6027C70CCB}|241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi.csproj|C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\admin\\calismay\u00F6netimi.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F885BB61-60DE-4AC2-AD23-1D6027C70CCB}|241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi.csproj|solutionrelative:241613042_sevgi\u00FCnal_blogsitesi\\admin\\calismay\u00F6netimi.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F885BB61-60DE-4AC2-AD23-1D6027C70CCB}|241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi.csproj|C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\admin\\deneyimy\u00F6netimi.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F885BB61-60DE-4AC2-AD23-1D6027C70CCB}|241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi.csproj|solutionrelative:241613042_sevgi\u00FCnal_blogsitesi\\admin\\deneyimy\u00F6netimi.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F885BB61-60DE-4AC2-AD23-1D6027C70CCB}|241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi.csproj|C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\admin\\yapilan\u0130sy\u00F6netimi.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F885BB61-60DE-4AC2-AD23-1D6027C70CCB}|241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi.csproj|solutionrelative:241613042_sevgi\u00FCnal_blogsitesi\\admin\\yapilan\u0130sy\u00F6netimi.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Yapilan\u0130sY\u00F6netimi.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\Admin\\Yapilan\u0130sY\u00F6netimi.aspx.cs",
+              "RelativeDocumentMoniker": "241613042_sevgi\u00FCnal_blogsitesi\\Admin\\Yapilan\u0130sY\u00F6netimi.aspx.cs",
+              "ToolTip": "C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\Admin\\Yapilan\u0130sY\u00F6netimi.aspx.cs",
+              "RelativeToolTip": "241613042_sevgi\u00FCnal_blogsitesi\\Admin\\Yapilan\u0130sY\u00F6netimi.aspx.cs",
+              "ViewState": "AgIAAF8AAAAAAAAAAAD4v1wAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T14:45:32.296Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CalismalarimRepository.cs",
+              "DocumentMoniker": "C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\Provider.Data\\Concrate\\CalismalarimRepository.cs",
+              "RelativeDocumentMoniker": "Provider.Data\\Concrate\\CalismalarimRepository.cs",
+              "ToolTip": "C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\Provider.Data\\Concrate\\CalismalarimRepository.cs",
+              "RelativeToolTip": "Provider.Data\\Concrate\\CalismalarimRepository.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAkwEoAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T07:25:56.446Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IHakkimdaRepository.cs",
+              "DocumentMoniker": "C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\Provider.Data\\Abstract\\IHakkimdaRepository.cs",
+              "RelativeDocumentMoniker": "Provider.Data\\Abstract\\IHakkimdaRepository.cs",
+              "ToolTip": "C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\Provider.Data\\Abstract\\IHakkimdaRepository.cs",
+              "RelativeToolTip": "Provider.Data\\Abstract\\IHakkimdaRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T12:04:40.111Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "isDeneyimRepository.cs",
+              "DocumentMoniker": "C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\Provider.Data\\Concrate\\isDeneyimRepository.cs",
+              "RelativeDocumentMoniker": "Provider.Data\\Concrate\\isDeneyimRepository.cs",
+              "ToolTip": "C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\Provider.Data\\Concrate\\isDeneyimRepository.cs*",
+              "RelativeToolTip": "Provider.Data\\Concrate\\isDeneyimRepository.cs*",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAowBIAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T11:52:32.757Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Yapilan\u0130sRepository.cs",
+              "DocumentMoniker": "C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\Provider.Data\\Concrate\\Yapilan\u0130sRepository.cs",
+              "RelativeDocumentMoniker": "Provider.Data\\Concrate\\Yapilan\u0130sRepository.cs",
+              "ToolTip": "C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\Provider.Data\\Concrate\\Yapilan\u0130sRepository.cs",
+              "RelativeToolTip": "Provider.Data\\Concrate\\Yapilan\u0130sRepository.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAgwHAAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T17:25:24.028Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CalismaY\u00F6netimi.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\Admin\\CalismaY\u00F6netimi.aspx.cs",
+              "RelativeDocumentMoniker": "241613042_sevgi\u00FCnal_blogsitesi\\Admin\\CalismaY\u00F6netimi.aspx.cs",
+              "ToolTip": "C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\Admin\\CalismaY\u00F6netimi.aspx.cs",
+              "RelativeToolTip": "241613042_sevgi\u00FCnal_blogsitesi\\Admin\\CalismaY\u00F6netimi.aspx.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwA0AAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T17:16:45.753Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "index.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\index.aspx.cs",
+              "RelativeDocumentMoniker": "241613042_sevgi\u00FCnal_blogsitesi\\index.aspx.cs",
+              "ToolTip": "C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\index.aspx.cs",
+              "RelativeToolTip": "241613042_sevgi\u00FCnal_blogsitesi\\index.aspx.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAQwAUAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T18:51:06.916Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "index.aspx",
+              "DocumentMoniker": "C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\index.aspx",
+              "RelativeDocumentMoniker": "241613042_sevgi\u00FCnal_blogsitesi\\index.aspx",
+              "ToolTip": "C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\index.aspx",
+              "RelativeToolTip": "241613042_sevgi\u00FCnal_blogsitesi\\index.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-13T18:08:04.144Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CalismaY\u00F6netimi.aspx",
+              "DocumentMoniker": "C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\Admin\\CalismaY\u00F6netimi.aspx",
+              "RelativeDocumentMoniker": "241613042_sevgi\u00FCnal_blogsitesi\\Admin\\CalismaY\u00F6netimi.aspx",
+              "ToolTip": "C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\Admin\\CalismaY\u00F6netimi.aspx",
+              "RelativeToolTip": "241613042_sevgi\u00FCnal_blogsitesi\\Admin\\CalismaY\u00F6netimi.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-18T11:56:09.363Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CalismalarimManager.cs",
+              "DocumentMoniker": "C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\Provider.Business\\Concrete\\CalismalarimManager.cs",
+              "RelativeDocumentMoniker": "Provider.Business\\Concrete\\CalismalarimManager.cs",
+              "ToolTip": "C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\Provider.Business\\Concrete\\CalismalarimManager.cs",
+              "RelativeToolTip": "Provider.Business\\Concrete\\CalismalarimManager.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAgwBIAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T06:21:42.606Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ICalismalarimServices.cs",
+              "DocumentMoniker": "C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\Provider.Business\\Abstract\\ICalismalarimServices.cs",
+              "RelativeDocumentMoniker": "Provider.Business\\Abstract\\ICalismalarimServices.cs",
+              "ToolTip": "C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\Provider.Business\\Abstract\\ICalismalarimServices.cs",
+              "RelativeToolTip": "Provider.Business\\Abstract\\ICalismalarimServices.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T06:18:58.511Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "index.html",
+              "DocumentMoniker": "C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\index.html",
+              "RelativeDocumentMoniker": "241613042_sevgi\u00FCnal_blogsitesi\\index.html",
+              "ToolTip": "C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\index.html",
+              "RelativeToolTip": "241613042_sevgi\u00FCnal_blogsitesi\\index.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-02-11T06:49:24.847Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "YetenekRepository.cs",
+              "DocumentMoniker": "C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\Provider.Data\\Concrate\\YetenekRepository.cs",
+              "RelativeDocumentMoniker": "Provider.Data\\Concrate\\YetenekRepository.cs",
+              "ToolTip": "C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\Provider.Data\\Concrate\\YetenekRepository.cs",
+              "RelativeToolTip": "Provider.Data\\Concrate\\YetenekRepository.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAGwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T10:49:16.647Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "blogDataSet.xsd",
+              "DocumentMoniker": "C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\Provider.Data\\blogDataSet.xsd",
+              "RelativeDocumentMoniker": "Provider.Data\\blogDataSet.xsd",
+              "ToolTip": "C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\Provider.Data\\blogDataSet.xsd",
+              "RelativeToolTip": "Provider.Data\\blogDataSet.xsd",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003579|",
+              "WhenOpened": "2026-02-10T13:46:21.285Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CalismaDTO.cs",
+              "DocumentMoniker": "C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\Entity.DTO\\Concrete\\CalismaDTO.cs",
+              "RelativeDocumentMoniker": "Entity.DTO\\Concrete\\CalismaDTO.cs",
+              "ToolTip": "C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\Entity.DTO\\Concrete\\CalismaDTO.cs",
+              "RelativeToolTip": "Entity.DTO\\Concrete\\CalismaDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T12:16:31.129Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ICalismalarimRepository.cs",
+              "DocumentMoniker": "C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\Provider.Data\\Abstract\\ICalismalarimRepository.cs",
+              "RelativeDocumentMoniker": "Provider.Data\\Abstract\\ICalismalarimRepository.cs",
+              "ToolTip": "C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\Provider.Data\\Abstract\\ICalismalarimRepository.cs",
+              "RelativeToolTip": "Provider.Data\\Abstract\\ICalismalarimRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T12:03:14.643Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "IYapilan\u0130sRepository.cs",
+              "DocumentMoniker": "C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\Provider.Data\\Abstract\\IYapilan\u0130sRepository.cs",
+              "RelativeDocumentMoniker": "Provider.Data\\Abstract\\IYapilan\u0130sRepository.cs",
+              "ToolTip": "C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\Provider.Data\\Abstract\\IYapilan\u0130sRepository.cs",
+              "RelativeToolTip": "Provider.Data\\Abstract\\IYapilan\u0130sRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T12:25:33.484Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IDTO.cs",
+              "DocumentMoniker": "C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\Entity.DTO\\Abstract\\IDTO.cs",
+              "RelativeDocumentMoniker": "Entity.DTO\\Abstract\\IDTO.cs",
+              "ToolTip": "C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\Entity.DTO\\Abstract\\IDTO.cs",
+              "RelativeToolTip": "Entity.DTO\\Abstract\\IDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T13:33:59.235Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "GenelBilgiRepository.cs",
+              "DocumentMoniker": "C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\Provider.Data\\Concrate\\GenelBilgiRepository.cs",
+              "RelativeDocumentMoniker": "Provider.Data\\Concrate\\GenelBilgiRepository.cs",
+              "ToolTip": "C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\Provider.Data\\Concrate\\GenelBilgiRepository.cs",
+              "RelativeToolTip": "Provider.Data\\Concrate\\GenelBilgiRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T06:25:51.5Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "IRepositoryy.cs",
+              "DocumentMoniker": "C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\Provider.Data\\Abstract\\IRepositoryy.cs",
+              "RelativeDocumentMoniker": "Provider.Data\\Abstract\\IRepositoryy.cs",
+              "ToolTip": "C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\Provider.Data\\Abstract\\IRepositoryy.cs",
+              "RelativeToolTip": "Provider.Data\\Abstract\\IRepositoryy.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T12:03:56.705Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "YetenekManager.cs",
+              "DocumentMoniker": "C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\Provider.Business\\Concrete\\YetenekManager.cs",
+              "RelativeDocumentMoniker": "Provider.Business\\Concrete\\YetenekManager.cs",
+              "ToolTip": "C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\Provider.Business\\Concrete\\YetenekManager.cs",
+              "RelativeToolTip": "Provider.Business\\Concrete\\YetenekManager.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAkwA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T10:45:27.843Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "DeneyimY\u00F6netimi.aspx",
+              "DocumentMoniker": "C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\Admin\\DeneyimY\u00F6netimi.aspx",
+              "RelativeDocumentMoniker": "241613042_sevgi\u00FCnal_blogsitesi\\Admin\\DeneyimY\u00F6netimi.aspx",
+              "ToolTip": "C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\Admin\\DeneyimY\u00F6netimi.aspx",
+              "RelativeToolTip": "241613042_sevgi\u00FCnal_blogsitesi\\Admin\\DeneyimY\u00F6netimi.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-18T11:57:52.665Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "blog.dbml",
+              "DocumentMoniker": "C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\Provider.Data\\Model\\blog.dbml",
+              "RelativeDocumentMoniker": "Provider.Data\\Model\\blog.dbml",
+              "ToolTip": "C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\Provider.Data\\Model\\blog.dbml",
+              "RelativeToolTip": "Provider.Data\\Model\\blog.dbml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001722|",
+              "WhenOpened": "2026-02-09T10:59:50.942Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "GelenMesajRepository.cs",
+              "DocumentMoniker": "C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\Provider.Data\\Concrate\\GelenMesajRepository.cs",
+              "RelativeDocumentMoniker": "Provider.Data\\Concrate\\GelenMesajRepository.cs",
+              "ToolTip": "C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\Provider.Data\\Concrate\\GelenMesajRepository.cs",
+              "RelativeToolTip": "Provider.Data\\Concrate\\GelenMesajRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAI4AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T08:54:02.32Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "EgitimY\u00F6netimi2.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\Admin\\EgitimY\u00F6netimi2.aspx.cs",
+              "RelativeDocumentMoniker": "241613042_sevgi\u00FCnal_blogsitesi\\Admin\\EgitimY\u00F6netimi2.aspx.cs",
+              "ToolTip": "C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\Admin\\EgitimY\u00F6netimi2.aspx.cs",
+              "RelativeToolTip": "241613042_sevgi\u00FCnal_blogsitesi\\Admin\\EgitimY\u00F6netimi2.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADUAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T07:49:43.189Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Yapilan\u0130sY\u00F6netimi.aspx",
+              "DocumentMoniker": "C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\Admin\\Yapilan\u0130sY\u00F6netimi.aspx",
+              "RelativeDocumentMoniker": "241613042_sevgi\u00FCnal_blogsitesi\\Admin\\Yapilan\u0130sY\u00F6netimi.aspx",
+              "ToolTip": "C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\Admin\\Yapilan\u0130sY\u00F6netimi.aspx",
+              "RelativeToolTip": "241613042_sevgi\u00FCnal_blogsitesi\\Admin\\Yapilan\u0130sY\u00F6netimi.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-02-09T07:59:29.972Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "EgitimY\u00F6netimi2.aspx",
+              "DocumentMoniker": "C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\Admin\\EgitimY\u00F6netimi2.aspx",
+              "RelativeDocumentMoniker": "241613042_sevgi\u00FCnal_blogsitesi\\Admin\\EgitimY\u00F6netimi2.aspx",
+              "ToolTip": "C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\Admin\\EgitimY\u00F6netimi2.aspx",
+              "RelativeToolTip": "241613042_sevgi\u00FCnal_blogsitesi\\Admin\\EgitimY\u00F6netimi2.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-02-09T07:26:10.209Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "EgitimRepository.cs",
+              "DocumentMoniker": "C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\Provider.Data\\Concrate\\EgitimRepository.cs",
+              "RelativeDocumentMoniker": "Provider.Data\\Concrate\\EgitimRepository.cs",
+              "ToolTip": "C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\Provider.Data\\Concrate\\EgitimRepository.cs",
+              "RelativeToolTip": "Provider.Data\\Concrate\\EgitimRepository.cs",
+              "ViewState": "AgIAAHYAAAAAAAAAAAAmwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T06:27:52.839Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "GelenMesajDTO.cs",
+              "DocumentMoniker": "C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\Entity.DTO\\Concrete\\GelenMesajDTO.cs",
+              "RelativeDocumentMoniker": "Entity.DTO\\Concrete\\GelenMesajDTO.cs",
+              "ToolTip": "C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\Entity.DTO\\Concrete\\GelenMesajDTO.cs",
+              "RelativeToolTip": "Entity.DTO\\Concrete\\GelenMesajDTO.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T05:50:20.983Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "IHakkimdaService.cs",
+              "DocumentMoniker": "C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\Provider.Business\\Abstract\\IHakkimdaService.cs",
+              "RelativeDocumentMoniker": "Provider.Business\\Abstract\\IHakkimdaService.cs",
+              "ToolTip": "C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\Provider.Business\\Abstract\\IHakkimdaService.cs",
+              "RelativeToolTip": "Provider.Business\\Abstract\\IHakkimdaService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T18:18:50.085Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "GelenBilgiManager.cs",
+              "DocumentMoniker": "C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\Provider.Business\\Concrete\\GelenBilgiManager.cs",
+              "RelativeDocumentMoniker": "Provider.Business\\Concrete\\GelenBilgiManager.cs",
+              "ToolTip": "C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\Provider.Business\\Concrete\\GelenBilgiManager.cs",
+              "RelativeToolTip": "Provider.Business\\Concrete\\GelenBilgiManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T18:18:44.181Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "GelenMesajY\u00F6netimi.aspx",
+              "DocumentMoniker": "C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\Admin\\GelenMesajY\u00F6netimi.aspx",
+              "RelativeDocumentMoniker": "241613042_sevgi\u00FCnal_blogsitesi\\Admin\\GelenMesajY\u00F6netimi.aspx",
+              "ToolTip": "C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\Admin\\GelenMesajY\u00F6netimi.aspx",
+              "RelativeToolTip": "241613042_sevgi\u00FCnal_blogsitesi\\Admin\\GelenMesajY\u00F6netimi.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-29T20:15:23.59Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "HakkimdaRepository.cs",
+              "DocumentMoniker": "C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\Provider.Data\\Concrate\\HakkimdaRepository.cs",
+              "RelativeDocumentMoniker": "Provider.Data\\Concrate\\HakkimdaRepository.cs",
+              "ToolTip": "C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\Provider.Data\\Concrate\\HakkimdaRepository.cs",
+              "RelativeToolTip": "Provider.Data\\Concrate\\HakkimdaRepository.cs",
+              "ViewState": "AgIAAH8AAAAAAAAAAADwv6AAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T07:15:47.23Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Yapilan\u0130sManager.cs",
+              "DocumentMoniker": "C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\Provider.Business\\Concrete\\Yapilan\u0130sManager.cs",
+              "RelativeDocumentMoniker": "Provider.Business\\Concrete\\Yapilan\u0130sManager.cs",
+              "ToolTip": "C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\Provider.Business\\Concrete\\Yapilan\u0130sManager.cs",
+              "RelativeToolTip": "Provider.Business\\Concrete\\Yapilan\u0130sManager.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAswAoAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T06:25:36.824Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "CalismaY\u00F6netimi.aspx.designer.cs",
+              "DocumentMoniker": "C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\Admin\\CalismaY\u00F6netimi.aspx.designer.cs",
+              "RelativeDocumentMoniker": "241613042_sevgi\u00FCnal_blogsitesi\\Admin\\CalismaY\u00F6netimi.aspx.designer.cs",
+              "ToolTip": "C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\Admin\\CalismaY\u00F6netimi.aspx.designer.cs",
+              "RelativeToolTip": "241613042_sevgi\u00FCnal_blogsitesi\\Admin\\CalismaY\u00F6netimi.aspx.designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T17:20:05.743Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "DeneyimY\u00F6netimi.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\Admin\\DeneyimY\u00F6netimi.aspx.cs",
+              "RelativeDocumentMoniker": "241613042_sevgi\u00FCnal_blogsitesi\\Admin\\DeneyimY\u00F6netimi.aspx.cs",
+              "ToolTip": "C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\Admin\\DeneyimY\u00F6netimi.aspx.cs",
+              "RelativeToolTip": "241613042_sevgi\u00FCnal_blogsitesi\\Admin\\DeneyimY\u00F6netimi.aspx.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAwwBcAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T17:18:10.86Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "IGenelBilgiRepository.cs",
+              "DocumentMoniker": "C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\Provider.Data\\Abstract\\IGenelBilgiRepository.cs",
+              "RelativeDocumentMoniker": "Provider.Data\\Abstract\\IGenelBilgiRepository.cs",
+              "ToolTip": "C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\Provider.Data\\Abstract\\IGenelBilgiRepository.cs",
+              "RelativeToolTip": "Provider.Data\\Abstract\\IGenelBilgiRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T19:49:32.583Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "IEgitimRepository.cs",
+              "DocumentMoniker": "C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\Provider.Data\\Abstract\\IEgitimRepository.cs",
+              "RelativeDocumentMoniker": "Provider.Data\\Abstract\\IEgitimRepository.cs",
+              "ToolTip": "C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\Provider.Data\\Abstract\\IEgitimRepository.cs",
+              "RelativeToolTip": "Provider.Data\\Abstract\\IEgitimRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T19:49:22.47Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "masteranasayfa.Master",
+              "DocumentMoniker": "C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\masteranasayfa.Master",
+              "RelativeDocumentMoniker": "241613042_sevgi\u00FCnal_blogsitesi\\masteranasayfa.Master",
+              "ToolTip": "C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\masteranasayfa.Master",
+              "RelativeToolTip": "241613042_sevgi\u00FCnal_blogsitesi\\masteranasayfa.Master",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-23T19:45:14.248Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "YetenekY\u00F6netimi.aspx",
+              "DocumentMoniker": "C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\Admin\\YetenekY\u00F6netimi.aspx",
+              "RelativeDocumentMoniker": "241613042_sevgi\u00FCnal_blogsitesi\\Admin\\YetenekY\u00F6netimi.aspx",
+              "ToolTip": "C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\Admin\\YetenekY\u00F6netimi.aspx",
+              "RelativeToolTip": "241613042_sevgi\u00FCnal_blogsitesi\\Admin\\YetenekY\u00F6netimi.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-22T19:45:25.636Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "AdminMaster.Master",
+              "DocumentMoniker": "C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\Admin\\AdminMaster.Master",
+              "RelativeDocumentMoniker": "241613042_sevgi\u00FCnal_blogsitesi\\Admin\\AdminMaster.Master",
+              "ToolTip": "C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\Admin\\AdminMaster.Master",
+              "RelativeToolTip": "241613042_sevgi\u00FCnal_blogsitesi\\Admin\\AdminMaster.Master",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-18T11:54:39.042Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "EgitimManager.cs",
+              "DocumentMoniker": "C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\Provider.Business\\Concrete\\EgitimManager.cs",
+              "RelativeDocumentMoniker": "Provider.Business\\Concrete\\EgitimManager.cs",
+              "ToolTip": "C:\\Users\\igves\\OneDrive\\Desktop\\241613042_sevgi\u00FCnal_blogsitesi\\241613042_sevgi\u00FCnal_blogsitesi\\Provider.Business\\Concrete\\EgitimManager.cs",
+              "RelativeToolTip": "Provider.Business\\Concrete\\EgitimManager.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T16:41:17.934Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
